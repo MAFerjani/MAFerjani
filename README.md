@@ -1,8 +1,8 @@
 # Muhammed Ali Ferjani
 
-Electrical and Electronic Engineering at the University of Tripoli, graduating February 2027.
-I work across hardware and software: embedded firmware, circuit design, signal processing and
-machine learning.
+Electrical and Electronic Engineering at the University of Tripoli, specialising in control
+engineering and graduating February 2027. I work across hardware and software: embedded firmware,
+circuit design, signal processing and machine learning.
 
 ## Projects
 
@@ -13,7 +13,7 @@ top face.
 **[Environmental monitoring system](https://github.com/MAFerjani/LED-bargraph-monitoring-system)**: ESP32, FreeRTOS, C++<br>
 Temperature and humidity monitoring with an LED bargraph, four concurrent tasks and a low-power mode.
 
-**Graduation project (in progress)**: Flutter, C++, signal processing<br>
+**Voice pitch estimation app**: Flutter, C++, signal processing (graduation project)<br>
 An Android app that helps Quran reciters and munshids (nasheed vocalists) by estimating the pitch of
 their voice.
 
